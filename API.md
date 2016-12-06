@@ -12,7 +12,7 @@ All function specific javascript function use `call_php()` to access php functio
     call_php (callback, action, var1, var2, var3, var4)  
 
 *  callback: used to send data back to calling function. **Needs to be defined but can be empty**
-*  action: defines what php function is executed. **Needed**
+*  action: defines what php function is executed. Same as the function names of [ts3admin.class](http://ts3admin.info/manual/classts3admin.html)  **Needed**
 *  var1-4: pass on data to the php function. these are always assigned in sequence as defined in the [ts3admin.class docs](http://ts3admin.info/manual/classts3admin.html)  
 
 The calling javascript function needs to look as following to function correctly:  
